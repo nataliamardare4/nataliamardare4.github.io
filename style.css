@@ -238,11 +238,16 @@ h1 {
 
 .project-header {
   display: flex;
+  align-items: flex-start;
   justify-content: space-between;
-  align-items: center;
-  margin-bottom: 0.75rem;
+  gap: 0.75rem;
 }
 
+.project-links,
+.project-header > a {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
 .project-tag {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
