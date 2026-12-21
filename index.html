@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
       rel="stylesheet"
     />
   </head>
@@ -23,20 +23,36 @@
           <span class="dot yellow"></span>
           <span class="dot green"></span>
           <span class="terminal-title">natalia_mardare &mdash; profile.sh</span>
+
+          <nav class="lang-switcher" aria-label="Language selector">
+            <button type="button" class="lang-btn active" data-lang="it">
+              IT
+            </button>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+            <button type="button" class="lang-btn" data-lang="fr">FR</button>
+            <button type="button" class="lang-btn" data-lang="de">DE</button>
+            <button type="button" class="lang-btn" data-lang="pt">PT</button>
+            <button type="button" class="lang-btn" data-lang="ro">RO</button>
+            <button type="button" class="lang-btn" data-lang="ru">RU</button>
+          </nav>
         </div>
 
         <div class="hero-content">
-          <p class="badge">AVAILABLE FOR DATA &amp; PYTHON ROLES</p>
+          <p class="badge" data-i18n="badge">
+            AVAILABLE FOR DATA &amp; PYTHON ROLES
+          </p>
           <h1>Natalia Mardare</h1>
-          <p class="subtitle">
+          <p class="subtitle" data-i18n="subtitle">
             Economics Graduate &bull; Python Developer &bull; Data &amp; Revenue
             Analyst
           </p>
-          <p class="bio">
+          <p class="bio" data-i18n="bio">
             Unisco un solido background in economia, amministrazione e
             hospitality di alto livello con lo sviluppo software in
-            <strong>Python</strong>, l’analisi dati (<strong>SQL, BigQuery, Tableau</strong>)
-            e le fondamenta di <strong>Cybersecurity &amp; Generative AI</strong>.
+            <strong>Python</strong>, l’analisi dati (<strong
+              >SQL, BigQuery, Tableau</strong
+            >) e le fondamenta di
+            <strong>Cybersecurity &amp; Generative AI</strong>.
           </p>
 
           <div class="cta-group">
@@ -45,6 +61,7 @@
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn-primary"
+              data-i18n="cta_github"
             >
               GitHub Profile
             </a>
@@ -53,6 +70,7 @@
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn-secondary"
+              data-i18n="cta_linkedin"
             >
               LinkedIn
             </a>
@@ -63,11 +81,12 @@
       <!-- Competenze Tech -->
       <section class="section">
         <h2 class="section-title">
-          <span class="accent">//</span> Core Stack &amp; Skills
+          <span class="accent">//</span>
+          <span data-i18n="skills_title">Core Stack &amp; Skills</span>
         </h2>
         <div class="skills-grid">
           <div class="skill-card">
-            <h3>Software &amp; Backend</h3>
+            <h3 data-i18n="skill_sw_title">Software &amp; Backend</h3>
             <div class="tags">
               <span>Python (OOP)</span>
               <span>Django</span>
@@ -81,7 +100,7 @@
           </div>
 
           <div class="skill-card">
-            <h3>Data &amp; Business Analytics</h3>
+            <h3 data-i18n="skill_data_title">Data &amp; Business Analytics</h3>
             <div class="tags">
               <span>SQL &amp; BigQuery</span>
               <span>Data Profiling</span>
@@ -92,12 +111,12 @@
           </div>
 
           <div class="skill-card">
-            <h3>Security, AI &amp; Languages</h3>
+            <h3 data-i18n="skill_sec_title">Security, AI &amp; Languages</h3>
             <div class="tags">
               <span>Cybersecurity</span>
               <span>Web Security &amp; Headers</span>
               <span>Generative AI</span>
-              <span>7 Languages</span>
+              <span data-i18n="tag_langs">7 Languages</span>
               <span>Revenue &amp; Ops</span>
             </div>
           </div>
@@ -107,14 +126,15 @@
       <!-- Progetti in Evidenza -->
       <section class="section">
         <h2 class="section-title">
-          <span class="accent">//</span> Featured Projects
+          <span class="accent">//</span>
+          <span data-i18n="projects_title">Featured Projects</span>
         </h2>
         <div class="projects-grid">
           <article class="project-card">
             <div class="project-header">
-              <span class="project-tag">
-                Flask &bull; SQLite3 &bull; Jinja2 &bull; Security
-              </span>
+              <span class="project-tag"
+                >Flask &bull; SQLite3 &bull; Jinja2 &bull; Security</span
+              >
               <div class="project-links">
                 <a
                   href="https://github.com/nataliamardare4/laboratory-web-flask"
@@ -132,7 +152,7 @@
               </div>
             </div>
             <h3>Lab Web Flask</h3>
-            <p>
+            <p data-i18n="proj_flask">
               Applicazione web To-Do List con pattern PRG, query
               <code>sqlite3</code> parametrizzate (<code>?</code>) anti-SQLi,
               auto-escaping <code>Jinja2</code> anti-XSS, response headers HTTP
@@ -142,9 +162,9 @@
 
           <article class="project-card">
             <div class="project-header">
-              <span class="project-tag">
-                Python &bull; Pandas &bull; pytest &bull; HMAC-SHA256
-              </span>
+              <span class="project-tag"
+                >Python &bull; Pandas &bull; pytest &bull; HMAC-SHA256</span
+              >
               <div class="project-links">
                 <a
                   href="https://github.com/nataliamardare4/search-blindspot-lab"
@@ -162,27 +182,30 @@
               </div>
             </div>
             <h3>Search Blindspot Lab</h3>
-            <p>
+            <p data-i18n="proj_blindspot">
               Toolkit di audit e confronto regimi su serie temporali di ricerca
               (<code>GLOBAL</code> vs <code>IT</code>). Implementa
               pseudonimizzazione HMAC-SHA256 (<code>s_*</code>), guardrail
               contro somme raw cross-source, stati di copertura espliciti
-              (<code>unavailable_by_design</code>) e 13 test <code>pytest</code>.
+              (<code>unavailable_by_design</code>) e 13 test
+              <code>pytest</code>.
             </p>
           </article>
 
           <article class="project-card">
             <div class="project-header">
               <span class="project-tag">Python &bull; OOP &bull; CLI</span>
-              <a
-                href="https://github.com/nataliamardare4/gestionale-ristorante"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Repo &nearr;</a
-              >
+              <div class="project-links">
+                <a
+                  href="https://github.com/nataliamardare4/gestionale-ristorante"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Repo &nearr;</a
+                >
+              </div>
             </div>
             <h3>Gestionale Ristorante</h3>
-            <p>
+            <p data-i18n="proj_resto">
               Applicazione gestionale modulare da riga di comando con
               architettura a livelli (<code>models</code>,
               <code>services</code>, <code>cli</code>, <code>utils</code>,
@@ -193,18 +216,24 @@
 
           <article class="project-card">
             <div class="project-header">
-              <span class="project-tag">Python &bull; SQLite &bull; Werkzeug</span>
-              <a
-                href="https://github.com/nataliamardare4/fuzzy-spiaggia-lab"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Repo &nearr;</a
+              <span class="project-tag"
+                >Python &bull; SQLite &bull; Werkzeug</span
               >
+              <div class="project-links">
+                <a
+                  href="https://github.com/nataliamardare4/fuzzy-spiaggia-lab"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Repo &nearr;</a
+                >
+              </div>
             </div>
             <h3>Fuzzy Spiaggia</h3>
-            <p>
+            <p data-i18n="proj_spiaggia">
               Applicazione CLI a strati per prenotazioni beach club con
-              autenticazione e hashing password tramite Werkzeug, ruoli (<code>admin</code>
+              autenticazione e hashing password tramite Werkzeug, ruoli (<code
+                >admin</code
+              >
               / <code>user</code>), controllo disponibilità ed eccezioni di
               dominio.
             </p>
@@ -212,16 +241,20 @@
 
           <article class="project-card">
             <div class="project-header">
-              <span class="project-tag">HTML5 &bull; CSS3 &bull; Grid &amp; Flexbox</span>
-              <a
-                href="https://github.com/nataliamardare4/webtraining"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Repo &nearr;</a
+              <span class="project-tag"
+                >HTML5 &bull; CSS3 &bull; Grid &amp; Flexbox</span
               >
+              <div class="project-links">
+                <a
+                  href="https://github.com/nataliamardare4/webtraining"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Repo &nearr;</a
+                >
+              </div>
             </div>
             <h3>WebTraining</h3>
-            <p>
+            <p data-i18n="proj_webtraining">
               Sito web multipagina in stile dark-tech dedicato all'apprendimento
               pratico dello sviluppo web, con logo SVG personalizzato, badge di
               livello, form di iscrizione, footer interattivo e sfondo binario
@@ -232,15 +265,17 @@
           <article class="project-card">
             <div class="project-header">
               <span class="project-tag">Data Quality &bull; Jupyter</span>
-              <a
-                href="https://github.com/nataliamardare4/eu-air-quality-profiling"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Repo &nearr;</a
-              >
+              <div class="project-links">
+                <a
+                  href="https://github.com/nataliamardare4/eu-air-quality-profiling"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Repo &nearr;</a
+                >
+              </div>
             </div>
             <h3>EU Air Quality Profiling</h3>
-            <p>
+            <p data-i18n="proj_air">
               Analisi di profiling e validazione su griglie interpolate della
               qualità dell’aria in Europa (PM2.5, NO2, O3) con controlli di
               integrità e pulizia dei dati.
@@ -250,15 +285,17 @@
           <article class="project-card">
             <div class="project-header">
               <span class="project-tag">Analytics &bull; Europe</span>
-              <a
-                href="https://github.com/nataliamardare4/eu-cities-profiling"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Repo &nearr;</a
-              >
+              <div class="project-links">
+                <a
+                  href="https://github.com/nataliamardare4/eu-cities-profiling"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Repo &nearr;</a
+                >
+              </div>
             </div>
             <h3>EU Cities Profiling</h3>
-            <p>
+            <p data-i18n="proj_cities">
               Valutazione sistematica della qualità dei dati sulle capitali
               europee con identificazione di anomalie, valori mancanti e
               metriche comparative.
@@ -268,15 +305,17 @@
           <article class="project-card">
             <div class="project-header">
               <span class="project-tag">Portfolio Hub</span>
-              <a
-                href="https://github.com/nataliamardare4/data-analytics-portfolio"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Repo &nearr;</a
-              >
+              <div class="project-links">
+                <a
+                  href="https://github.com/nataliamardare4/data-analytics-portfolio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Repo &nearr;</a
+                >
+              </div>
             </div>
             <h3>Data Analytics Portfolio</h3>
-            <p>
+            <p data-i18n="proj_hub">
               Indice centrale dei progetti di analisi dati, dashboard e notebook
               esplorativi sviluppati in Python, SQL e Tableau.
             </p>
@@ -285,11 +324,268 @@
       </section>
 
       <footer class="footer">
-        <p>
+        <p data-i18n="footer">
           &copy; 2026 Natalia Mardare &bull; Built with HTML5 &amp; CSS3 &bull;
           Hosted on GitHub Pages
         </p>
       </footer>
     </main>
+
+    <script>
+      const TRANSLATIONS = {
+        it: {
+          badge: "AVAILABLE FOR DATA & PYTHON ROLES",
+          subtitle:
+            "Economics Graduate &bull; Python Developer &bull; Data & Revenue Analyst",
+          bio: "Unisco un solido background in economia, amministrazione e hospitality di alto livello con lo sviluppo software in <strong>Python</strong>, l’analisi dati (<strong>SQL, BigQuery, Tableau</strong>) e le fondamenta di <strong>Cybersecurity &amp; Generative AI</strong>.",
+          cta_github: "GitHub Profile",
+          cta_linkedin: "LinkedIn",
+          skills_title: "Core Stack & Skills",
+          skill_sw_title: "Software & Backend",
+          skill_data_title: "Data & Business Analytics",
+          skill_sec_title: "Security, AI & Languages",
+          tag_langs: "7 Languages",
+          projects_title: "Featured Projects",
+          proj_flask:
+            "Applicazione web To-Do List con pattern PRG, query <code>sqlite3</code> parametrizzate (<code>?</code>) anti-SQLi, auto-escaping <code>Jinja2</code> anti-XSS, response headers HTTP parametrizzati in <code>config.py</code> e stile CSS dark tech.",
+          proj_blindspot:
+            "Toolkit di audit e confronto regimi su serie temporali di ricerca (<code>GLOBAL</code> vs <code>IT</code>). Implementa pseudonimizzazione HMAC-SHA256 (<code>s_*</code>), guardrail contro somme raw cross-source, stati di copertura espliciti (<code>unavailable_by_design</code>) e 13 test <code>pytest</code>.",
+          proj_resto:
+            "Applicazione gestionale modulare da riga di comando con architettura a livelli (<code>models</code>, <code>services</code>, <code>cli</code>, <code>utils</code>, <code>data</code>), gestione eccezioni di dominio e suite di test automatici.",
+          proj_spiaggia:
+            "Applicazione CLI a strati per prenotazioni beach club con autenticazione e hashing password tramite Werkzeug, ruoli (<code>admin</code> / <code>user</code>), controllo disponibilità ed eccezioni di dominio.",
+          proj_webtraining:
+            "Sito web multipagina in stile dark-tech dedicato all'apprendimento pratico dello sviluppo web, con logo SVG personalizzato, badge di livello, form di iscrizione, footer interattivo e sfondo binario animato (<code>giphy.gif</code>).",
+          proj_air:
+            "Analisi di profiling e validazione su griglie interpolate della qualità dell’aria in Europa (PM2.5, NO2, O3) con controlli di integrità e pulizia dei dati.",
+          proj_cities:
+            "Valutazione sistematica della qualità dei dati sulle capitali europee con identificazione di anomalie, valori mancanti e metriche comparative.",
+          proj_hub:
+            "Indice centrale dei progetti di analisi dati, dashboard e notebook esplorativi sviluppati in Python, SQL e Tableau.",
+          footer:
+            "&copy; 2026 Natalia Mardare &bull; Built with HTML5 &amp; CSS3 &bull; Hosted on GitHub Pages",
+        },
+        en: {
+          badge: "AVAILABLE FOR DATA & PYTHON ROLES",
+          subtitle:
+            "Economics Graduate &bull; Python Developer &bull; Data & Revenue Analyst",
+          bio: "I combine a strong economics, administration, and luxury hospitality background with <strong>Python</strong> development, data analytics (<strong>SQL, BigQuery, Tableau</strong>), and foundations in <strong>Cybersecurity &amp; Generative AI</strong>.",
+          cta_github: "GitHub Profile",
+          cta_linkedin: "LinkedIn",
+          skills_title: "Core Stack & Skills",
+          skill_sw_title: "Software & Backend",
+          skill_data_title: "Data & Business Analytics",
+          skill_sec_title: "Security, AI & Languages",
+          tag_langs: "7 Languages",
+          projects_title: "Featured Projects",
+          proj_flask:
+            "To-Do web app using PRG pattern, parameterized <code>sqlite3</code> queries (<code>?</code>) against SQLi, <code>Jinja2</code> auto-escaping against XSS, configurable HTTP headers in <code>config.py</code>, and dark-tech CSS.",
+          proj_blindspot:
+            "Audit and regime-comparison toolkit for search demand time series (<code>GLOBAL</code> vs <code>IT</code>). Implements HMAC-SHA256 pseudonymization (<code>s_*</code>), cross-source raw-sum guardrails, explicit coverage states (<code>unavailable_by_design</code>), and 13 <code>pytest</code> tests.",
+          proj_resto:
+            "Modular CLI restaurant management app with layered architecture (<code>models</code>, <code>services</code>, <code>cli</code>, <code>utils</code>, <code>data</code>), domain exceptions, and automated tests.",
+          proj_spiaggia:
+            "Layered CLI beach-club booking app with Werkzeug password hashing, roles (<code>admin</code> / <code>user</code>), availability checks, and domain exceptions.",
+          proj_webtraining:
+            "Multi-page dark-tech web learning site with custom SVG logo, level badges, sign-up form, interactive footer, and animated binary background (<code>giphy.gif</code>).",
+          proj_air:
+            "Profiling and validation of interpolated European air-quality grids (PM2.5, NO2, O3) with integrity and cleaning checks.",
+          proj_cities:
+            "Systematic data-quality evaluation across European capitals covering anomalies, missing values, and comparative metrics.",
+          proj_hub:
+            "Central hub for analytics projects, dashboards, and exploratory notebooks built with Python, SQL, and Tableau.",
+          footer:
+            "&copy; 2026 Natalia Mardare &bull; Built with HTML5 &amp; CSS3 &bull; Hosted on GitHub Pages",
+        },
+        fr: {
+          badge: "DISPONIBLE POUR POSTES DATA & PYTHON",
+          subtitle:
+            "Diplômée en Économie &bull; Développeuse Python &bull; Analyste Data &amp; Revenue",
+          bio: "J’allie une solide base en économie, administration et hospitalité haut de gamme au développement <strong>Python</strong>, à l’analyse de données (<strong>SQL, BigQuery, Tableau</strong>) et aux bases en <strong>Cybersécurité &amp; IA générative</strong>.",
+          cta_github: "Profil GitHub",
+          cta_linkedin: "LinkedIn",
+          skills_title: "Stack & Compétences",
+          skill_sw_title: "Logiciel & Backend",
+          skill_data_title: "Data & Business Analytics",
+          skill_sec_title: "Sécurité, IA & Langues",
+          tag_langs: "7 Langues",
+          projects_title: "Projets mis en avant",
+          proj_flask:
+            "Application web To-Do avec motif PRG, requêtes <code>sqlite3</code> paramétrées (<code>?</code>), auto-échappement <code>Jinja2</code>, en-têtes HTTP configurables dans <code>config.py</code> et style dark tech.",
+          proj_blindspot:
+            "Outil d’audit et de comparaison de régimes sur séries temporelles de recherche (<code>GLOBAL</code> vs <code>IT</code>) avec pseudonymisation HMAC-SHA256 (<code>s_*</code>), garde-fous et 13 tests <code>pytest</code>.",
+          proj_resto:
+            "Application CLI modulaire de gestion de restaurant avec architecture en couches (<code>models</code>, <code>services</code>, <code>cli</code>, <code>utils</code>, <code>data</code>) et tests automatisés.",
+          proj_spiaggia:
+            "Application CLI de réservation de plage avec hachage Werkzeug, rôles (<code>admin</code> / <code>user</code>) et vérification de disponibilité.",
+          proj_webtraining:
+            "Site pédagogique dark-tech multi-pages avec logo SVG, badges, formulaire, pied de page interactif et fond binaire animé (<code>giphy.gif</code>).",
+          proj_air:
+            "Profilage et validation de grilles européennes de qualité de l’air (PM2.5, NO2, O3) avec contrôles d’intégrité.",
+          proj_cities:
+            "Évaluation systématique de la qualité des données sur les capitales européennes (anomalies, valeurs manquantes).",
+          proj_hub:
+            "Hub central des projets d’analyse de données, tableaux de bord et notebooks en Python, SQL et Tableau.",
+          footer:
+            "&copy; 2026 Natalia Mardare &bull; HTML5 &amp; CSS3 &bull; GitHub Pages",
+        },
+        de: {
+          badge: "OFFEN FÜR DATA- & PYTHON-ROLLEN",
+          subtitle:
+            "Wirtschaftswissenschaftlerin &bull; Python-Entwicklerin &bull; Data &amp; Revenue Analyst",
+          bio: "Ich verbinde fundierte Erfahrung in Wirtschaft, Verwaltung und gehobener Hospitality mit <strong>Python</strong>-Entwicklung, Datenanalyse (<strong>SQL, BigQuery, Tableau</strong>) sowie Grundlagen in <strong>Cybersecurity &amp; Generativer KI</strong>.",
+          cta_github: "GitHub-Profil",
+          cta_linkedin: "LinkedIn",
+          skills_title: "Kernstack & Fähigkeiten",
+          skill_sw_title: "Software & Backend",
+          skill_data_title: "Data & Business Analytics",
+          skill_sec_title: "Security, KI & Sprachen",
+          tag_langs: "7 Sprachen",
+          projects_title: "Ausgewählte Projekte",
+          proj_flask:
+            "To-Do-Web-App mit PRG-Muster, parametrisierten <code>sqlite3</code>-Abfragen (<code>?</code>), <code>Jinja2</code>-Auto-Escaping, HTTP-Headern in <code>config.py</code> und Dark-Tech-CSS.",
+          proj_blindspot:
+            "Audit- und Regimevergleichs-Toolkit für Suchzeitreihen (<code>GLOBAL</code> vs <code>IT</code>) mit HMAC-SHA256-Pseudonymisierung (<code>s_*</code>), Guardrails und 13 <code>pytest</code>-Tests.",
+          proj_resto:
+            "Modulare CLI-Restaurantverwaltung mit Schichtarchitektur (<code>models</code>, <code>services</code>, <code>cli</code>, <code>utils</code>, <code>data</code>) und automatisierten Tests.",
+          proj_spiaggia:
+            "CLI-Buchungs-App für Beach Clubs mit Werkzeug-Hashing, Rollen (<code>admin</code> / <code>user</code>) und Verfügbarkeitsprüfung.",
+          proj_webtraining:
+            "Mehrseitige Dark-Tech-Lernwebsite mit SVG-Logo, Badges, Formular, interaktivem Footer und animiertem Binärhintergrund (<code>giphy.gif</code>).",
+          proj_air:
+            "Profiling und Validierung interpolierter Luftqualitätsdaten in Europa (PM2.5, NO2, O3) mit Integritätsprüfungen.",
+          proj_cities:
+            "Systematische Datenqualitätsprüfung europäischer Hauptstädte inklusive Anomalien und fehlender Werte.",
+          proj_hub:
+            "Zentraler Hub für Datenanalyse-Projekte, Dashboards und Notebooks mit Python, SQL und Tableau.",
+          footer:
+            "&copy; 2026 Natalia Mardare &bull; HTML5 &amp; CSS3 &bull; GitHub Pages",
+        },
+        pt: {
+          badge: "DISPONÍVEL PARA FUNÇÕES DATA & PYTHON",
+          subtitle:
+            "Economista &bull; Desenvolvedora Python &bull; Data &amp; Revenue Analyst",
+          bio: "Uno uma base sólida em economia, administração e hospitalidade de alto padrão ao desenvolvimento <strong>Python</strong>, análise de dados (<strong>SQL, BigQuery, Tableau</strong>) e fundamentos de <strong>Cybersecurity &amp; IA Generativa</strong>.",
+          cta_github: "Perfil GitHub",
+          cta_linkedin: "LinkedIn",
+          skills_title: "Stack & Competências",
+          skill_sw_title: "Software & Backend",
+          skill_data_title: "Data & Business Analytics",
+          skill_sec_title: "Segurança, IA & Idiomas",
+          tag_langs: "7 Idiomas",
+          projects_title: "Projetos em destaque",
+          proj_flask:
+            "App web To-Do com padrão PRG, consultas <code>sqlite3</code> parametrizadas (<code>?</code>), auto-escape <code>Jinja2</code>, headers HTTP em <code>config.py</code> e CSS dark tech.",
+          proj_blindspot:
+            "Toolkit de auditoria e comparação de regimes em séries de busca (<code>GLOBAL</code> vs <code>IT</code>) com pseudonimização HMAC-SHA256 (<code>s_*</code>), guardrails e 13 testes <code>pytest</code>.",
+          proj_resto:
+            "Aplicação CLI modular de gestão de restaurante com arquitetura em camadas (<code>models</code>, <code>services</code>, <code>cli</code>, <code>utils</code>, <code>data</code>) e testes.",
+          proj_spiaggia:
+            "App CLI de reservas de praia com hash Werkzeug, perfis (<code>admin</code> / <code>user</code>) e verificação de disponibilidade.",
+          proj_webtraining:
+            "Site educativo dark-tech multipágina com logo SVG, emblemas, formulário, rodapé interativo e fundo binário (<code>giphy.gif</code>).",
+          proj_air:
+            "Perfilamento e validação de grades europeias de qualidade do ar (PM2.5, NO2, O3) com checagens de integridade.",
+          proj_cities:
+            "Avaliação sistemática da qualidade de dados das capitais europeias com anomalias e métricas comparativas.",
+          proj_hub:
+            "Hub central de projetos de dados, dashboards e notebooks em Python, SQL e Tableau.",
+          footer:
+            "&copy; 2026 Natalia Mardare &bull; HTML5 &amp; CSS3 &bull; GitHub Pages",
+        },
+        ro: {
+          badge: "DISPONIBILĂ PENTRU ROLURI DATA & PYTHON",
+          subtitle:
+            "Absolventă Economie &bull; Dezvoltator Python &bull; Data &amp; Revenue Analyst",
+          bio: "Îmbin o bază solidă în economie, administrație și ospitalitate premium cu dezvoltarea <strong>Python</strong>, analiza de date (<strong>SQL, BigQuery, Tableau</strong>) și bazele de <strong>Cybersecurity &amp; AI Generativ</strong>.",
+          cta_github: "Profil GitHub",
+          cta_linkedin: "LinkedIn",
+          skills_title: "Stack & Competențe",
+          skill_sw_title: "Software & Backend",
+          skill_data_title: "Data & Business Analytics",
+          skill_sec_title: "Securitate, AI & Limbi",
+          tag_langs: "7 Limbi",
+          projects_title: "Proiecte reprezentative",
+          proj_flask:
+            "Aplicație web To-Do cu pattern PRG, interogări <code>sqlite3</code> parametrizate (<code>?</code>), auto-escaping <code>Jinja2</code>, headere HTTP în <code>config.py</code> și stil dark tech.",
+          proj_blindspot:
+            "Toolkit de audit și comparare a regimurilor pe serii de căutare (<code>GLOBAL</code> vs <code>IT</code>) cu pseudonimizare HMAC-SHA256 (<code>s_*</code>), guardrails și 13 teste <code>pytest</code>.",
+          proj_resto:
+            "Aplicație CLI modulară pentru restaurante cu arhitectură pe straturi (<code>models</code>, <code>services</code>, <code>cli</code>, <code>utils</code>, <code>data</code>) și teste automate.",
+          proj_spiaggia:
+            "Aplicație CLI de rezervări pe plajă cu hashing Werkzeug, roluri (<code>admin</code> / <code>user</code>) și verificare de disponibilitate.",
+          proj_webtraining:
+            "Site educațional dark-tech multipagină cu logo SVG, insigne, formular, footer interactiv și fundal binar animat (<code>giphy.gif</code>).",
+          proj_air:
+            "Profilarea și validarea grilelor europene de calitate a aerului (PM2.5, NO2, O3) cu verificări de integritate.",
+          proj_cities:
+            "Evaluare sistematică a calității datelor pentru capitalele europene, cu anomalii și valori lipsă.",
+          proj_hub:
+            "Hub central pentru proiecte de analiză de date, dashboard-uri și notebook-uri în Python, SQL și Tableau.",
+          footer:
+            "&copy; 2026 Natalia Mardare &bull; HTML5 &amp; CSS3 &bull; GitHub Pages",
+        },
+        ru: {
+          badge: "ОТКРЫТА К РОЛЯМ DATA & PYTHON",
+          subtitle:
+            "Экономист &bull; Python-разработчик &bull; Data &amp; Revenue Analyst",
+          bio: "Сочетаю опыт в экономике, администрировании и премиальном hospitality с разработкой на <strong>Python</strong>, аналитикой данных (<strong>SQL, BigQuery, Tableau</strong>) и основами <strong>Cybersecurity &amp; Generative AI</strong>.",
+          cta_github: "Профиль GitHub",
+          cta_linkedin: "LinkedIn",
+          skills_title: "Стек и навыки",
+          skill_sw_title: "Разработка и Backend",
+          skill_data_title: "Аналитика данных",
+          skill_sec_title: "Безопасность, ИИ и языки",
+          tag_langs: "7 языков",
+          projects_title: "Избранные проекты",
+          proj_flask:
+            "Веб-приложение To-Do с паттерном PRG, параметризованными запросами <code>sqlite3</code> (<code>?</code>), экранированием <code>Jinja2</code>, HTTP-заголовками в <code>config.py</code> и dark-tech стилем.",
+          proj_blindspot:
+            "Инструмент аудита и сравнения режимов поисковых рядов (<code>GLOBAL</code> vs <code>IT</code>) с псевдонимизацией HMAC-SHA256 (<code>s_*</code>), защитными правилами и 13 тестами <code>pytest</code>.",
+          proj_resto:
+            "Модульное CLI-приложение для ресторана со слоистой архитектурой (<code>models</code>, <code>services</code>, <code>cli</code>, <code>utils</code>, <code>data</code>) и автотестами.",
+          proj_spiaggia:
+            "CLI-сервис бронирования пляжа с хешированием Werkzeug, ролями (<code>admin</code> / <code>user</code>) и проверкой доступности.",
+          proj_webtraining:
+            "Многостраничный dark-tech сайт для обучения вебу с SVG-логотипом, бейджами, формой и бинарным фоном (<code>giphy.gif</code>).",
+          proj_air:
+            "Профилирование и валидация европейских сеток качества воздуха (PM2.5, NO2, O3) с проверкой целостности.",
+          proj_cities:
+            "Системная оценка качества данных по столицам Европы: аномалии, пропуски и сравнительные метрики.",
+          proj_hub:
+            "Единый каталог аналитических проектов, дашбордов и ноутбуков на Python, SQL и Tableau.",
+          footer:
+            "&copy; 2026 Natalia Mardare &bull; HTML5 &amp; CSS3 &bull; GitHub Pages",
+        },
+      };
+
+      function applyLanguage(lang) {
+        const dict = TRANSLATIONS[lang] || TRANSLATIONS.it;
+        document.documentElement.lang = lang;
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (dict[key]) el.innerHTML = dict[key];
+        });
+        document.querySelectorAll(".lang-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.lang === lang);
+        });
+        try {
+          localStorage.setItem("portfolio_lang", lang);
+        } catch (_) {}
+      }
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
+      });
+
+      const savedLang = (() => {
+        try {
+          return localStorage.getItem("portfolio_lang");
+        } catch (_) {
+          return null;
+        }
+      })();
+      applyLanguage(savedLang || "it");
+    </script>
   </body>
 </html>
