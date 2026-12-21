@@ -324,6 +324,20 @@ h1 {
   color: var(--accent-cyan);
 }
 
+.project-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.project-header {
+  gap: 0.5rem;
+}
+
+.project-links {
+  font-size: 0.78rem;
+}
+
 /* Footer */
 .footer {
   text-align: center;
