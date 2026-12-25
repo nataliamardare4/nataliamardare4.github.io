@@ -1,0 +1,30 @@
+# Natalia Mardare
+
+> Python developer and data analyst in Italy: Google Data Analytics certified, 496 hours of Python and full-stack training, 7 languages. Projects, skills and CV.
+
+Economics graduate with 12+ years of professional experience, 496 hours of Python and full-stack training, Google Data Analytics certification and multilingual customer-facing work. Open to Data Analyst and junior Python roles.
+
+## Skills
+- Programming: Python (OOP), Flask, SQLAlchemy, Django, Rust, Tkinter, pytest, Git & GitHub
+- Data & visualization: SQL, BigQuery, Pandas, Jupyter, Tableau, Google Analytics 4, Excel
+- AI skills: Generative AI, AI literacy, GenAI in security, AI & sales automation
+- Security: Cybersecurity risk, Data privacy, SQLi / XSS protection, Password hashing
+
+## Projects
+- [DCA Italy Dashboard](https://github.com/nataliamardare4/dca-italy-dashboard): Bilingual dashboard on Italian search interest in eating disorders (DCA), built on Google Trends exports and an official ISS snapshot.
+- [Search Blindspot Lab](https://github.com/nataliamardare4/search-blindspot-lab): Audit and regime-comparison toolkit for search demand time series (`GLOBAL` vs `IT`). Implements HMAC-SHA256 pseudonymization (`s_*`), cross-source raw-sum guardrails, explicit coverage states (`unavailable_by_design`), and 13 `pytest` tests.
+- [Gestionale Ristorante](https://github.com/nataliamardare4/gestionale-ristorante): Modular CLI restaurant management app with layered architecture (`models`, `services`, `cli`, `utils`, `data`), domain exceptions, and automated tests.
+- [Lab Web Flask](https://github.com/nataliamardare4/laboratory-web-flask): To-Do web app using PRG pattern, parameterized `sqlite3` queries (`?`) against SQLi, `Jinja2` auto-escaping against XSS, configurable HTTP headers in `config.py`, and dark-tech CSS.
+- [EU Air Quality Profiling](https://github.com/nataliamardare4/eu-air-quality-profiling): Profiling and validation of interpolated European air-quality grids (PM2.5, NO2, O3) with integrity and cleaning checks.
+- [EU Cities Profiling](https://github.com/nataliamardare4/eu-cities-profiling): Systematic data-quality evaluation across European capitals covering anomalies, missing values, and comparative metrics.
+- [Data Analytics Portfolio](https://github.com/nataliamardare4/data-analytics-portfolio): Central hub for analytics projects, dashboards, and exploratory notebooks built with Python, SQL, and Tableau.
+- [Fuzzy Spiaggia](https://github.com/nataliamardare4/fuzzy-spiaggia-lab): Layered CLI beach-club booking app with Werkzeug password hashing, roles (`admin` / `user`), availability checks, and domain exceptions.
+- [WebTraining](https://github.com/nataliamardare4/webtraining): Multi-page dark-tech web learning site with custom SVG logo, level badges, sign-up form, interactive footer, and animated binary background (`giphy.gif`).
+
+## Languages
+Romanian (Native), Italian (C1 · CELI 4), English (C1 (CEFR)), French (Fluent), Russian (Fluent), German (Intermediate), Portuguese (Intermediate)
+
+## Links
+- [CV](https://nataliamardare4.github.io/cv.html)
+- [LinkedIn](https://www.linkedin.com/in/nataliamardare)
+- [GitHub](https://github.com/nataliamardare4)

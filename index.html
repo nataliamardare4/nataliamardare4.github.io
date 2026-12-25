@@ -1,361 +1,63 @@
-<!doctype html>
-<html lang="it">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Natalia Mardare | Python, Data Analytics &amp; AI Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header class="topbar">
-      <div class="wrap topbar-in">
-        <a class="brand" href="#home"><strong>Natalia Mardare</strong><span>Python &amp; Data Analyst</span></a>
-        <nav class="nav"><a href="#home" data-i18n="nav_home">Home</a><a href="#projects" data-i18n="nav_projects">Progetti</a><a href="#areas" data-i18n="nav_areas">Aree</a><a href="#skills" data-i18n="nav_skills">Competenze</a><a href="#profile" data-i18n="nav_profile">Profilo</a><a href="#contact" data-i18n="nav_contact">Contatti</a></nav>
-        <div class="tools">
-          <select id="lang" aria-label="Language"><option value="it">IT</option><option value="en">EN</option><option value="fr">FR</option><option value="de">DE</option><option value="pt">PT</option><option value="ro">RO</option><option value="ru">RU</option></select>
-          <div class="theme" role="group" aria-label="Theme">
-            <button type="button" data-theme-btn="auto" title="Auto" aria-label="Auto">&#9680;</button>
-            <button type="button" data-theme-btn="light" title="Light" aria-label="Light">&#9728;</button>
-            <button type="button" data-theme-btn="dark" title="Dark" aria-label="Dark">&#9790;</button>
-          </div>
-          <a class="btn btn-primary btn-small" href="#contact" data-i18n="cta_contact">Contattami</a>
-        </div>
-      </div>
-    </header>
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natalia Mardare | Python Developer &amp; Data Analyst</title>
+<meta name="description" content="Python developer and data analyst in Italy: Google Data Analytics certified, 496 hours of Python and full-stack training, 7 languages. Projects, skills and CV.">
+<meta name="author" content="Natalia Mardare"><meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://nataliamardare4.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="profile"><meta property="og:url" content="https://nataliamardare4.github.io/"><meta property="og:site_name" content="natalia_mardare.py">
+<meta property="og:title" content="Natalia Mardare | Python Developer &amp; Data Analyst"><meta property="og:description" content="Python developer and data analyst in Italy: Google Data Analytics certified, 496 hours of Python and full-stack training, 7 languages. Projects, skills and CV.">
+<meta property="og:image" content="https://nataliamardare4.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Natalia Mardare, Python Developer and Data Analyst">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://nataliamardare4.github.io/", "mainEntity": {"@type": "Person", "name": "Natalia Mardare", "alternateName": "natalia_mardare.py", "jobTitle": "Python Developer & Data Analyst", "url": "https://nataliamardare4.github.io/", "sameAs": ["https://www.linkedin.com/in/nataliamardare", "https://github.com/nataliamardare4"], "knowsAbout": ["Python (OOP)", "Flask", "SQLAlchemy", "Django", "Rust", "Tkinter", "pytest", "Git & GitHub", "SQL", "BigQuery", "Pandas", "Jupyter", "Tableau", "Google Analytics 4", "Excel", "Generative AI", "AI literacy", "GenAI in security", "AI & sales automation", "Cybersecurity risk", "Data privacy", "SQLi / XSS protection", "Password hashing"], "knowsLanguage": ["Romanian", "Italian", "English", "French", "Russian", "German", "Portuguese"], "alumniOf": "Academy of Economic Studies of Moldova"}}</script>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("nm_theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><div class="wrap bar"><a class="brand" href="#"><span>&gt;_</span> natalia_mardare.py</a><nav><a href="#s-skills" data-t="nav_skills">Skills</a><a href="#s-projects" data-t="nav_projects">Projects</a><a href="#s-road" data-t="nav_road">Learning</a><a href="#s-exp" data-t="nav_exp">Experience</a><a href="#s-end" data-t="nav_cert">Certificates</a></nav>
+<div class="lang"><select id="lang" aria-label="Language"><option value="en">EN</option><option value="it">IT</option><option value="fr">FR</option><option value="de">DE</option><option value="pt">PT</option><option value="ro">RO</option><option value="ru">RU</option></select><button type="button" id="theme" title="Light / dark" aria-label="Light / dark">☀</button></div></div></header>
+<main>
+<div class="wrap hero"><div><p class="open" data-t="open">Open to Data Analyst and junior Python roles</p><h1 data-t="title">Python developer who turns data into answers people can use.</h1><p class="lead" data-t="lead">Economics graduate with 12+ years of professional experience, 496 hours of Python and full-stack training, Google Data Analytics certification and multilingual customer-facing work.</p>
+<p class="ctas"><a class="btn main" href="#s-projects" data-t="cta_p">See my work</a><a class="btn" href="cv.html" data-t="cv">View CV</a><a class="btn" href="https://www.linkedin.com/in/nataliamardare" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="https://github.com/nataliamardare4" target="_blank" rel="noopener noreferrer">GitHub</a></p></div>
+<div class="code"><div class="codebar"><i></i><i></i><i></i><span>natalia_mardare.py</span></div><pre><code><b>def</b> <u>open_to_work</u>(cls):
+    cls.status = <s>"open to work"</s>
+    <b>return</b> cls
 
-    <main>
-      <section id="home" class="band">
-        <div class="wrap hero">
-          <div>
-            <p class="eyebrow">Python &middot; Data Analytics &middot; SQL &amp; BigQuery &middot; Tableau &middot; Cybersecurity &middot; Generative AI</p>
-            <h1 data-i18n="headline">Trasformo dati e codice in soluzioni chiare e affidabili.</h1>
-            <p class="subtitle" data-i18n="subtitle">Economics Graduate &bull; Python Developer &bull; Data &amp; Revenue Analyst</p>
-            <p class="lead" data-i18n="bio"></p>
-            <div class="cta-group">
-              <a class="btn btn-primary" href="#projects" data-i18n="view_projects">Guarda i progetti</a>
-              <a class="btn btn-secondary" href="https://github.com/nataliamardare4" target="_blank" rel="noopener noreferrer" data-i18n="cta_github">GitHub Profile</a>
-              <a class="btn btn-secondary" href="https://www.linkedin.com/in/nataliamardare" target="_blank" rel="noopener noreferrer" data-i18n="cta_linkedin">LinkedIn</a>
-            </div>
-          </div>
-          <aside class="side">
-            <div class="card"><p class="label" data-i18n="card_avail_label">DISPONIBILITÀ</p><h2 data-i18n="card_avail_title">Ruoli Data & Python</h2><p data-i18n="card_avail_text">Sviluppo in Python, analisi dati con SQL, BigQuery e Tableau, data quality.</p></div>
-            <div class="card"><p class="label" data-i18n="card_strength_label">PUNTO DI FORZA</p><p data-i18n="card_strength_text">Un profilo ibrido: economia, amministrazione e hospitality unite a sviluppo software e analisi dati.</p></div>
-            <div class="card summary">
-              <h2 data-i18n="summary_title">Profilo in sintesi</h2>
-              <p><span data-i18n="summary_sub">Temi nei progetti pubblicati</span></p>
-              <ul>
-<li data-count="python"><p><span>Python</span><b></b></p><div class="bar"><i></i></div></li>
-<li data-count="data"><p><span data-i18n="filter_data">Dati</span><b></b></p><div class="bar"><i></i></div></li>
-<li data-count="security"><p><span data-i18n="filter_security">Sicurezza</span><b></b></p><div class="bar"><i></i></div></li>
-<li data-count="web"><p><span>Web</span><b></b></p><div class="bar"><i></i></div></li>
-              </ul>
-            </div>
-          </aside>
-        </div>
-      </section>
+<mark>@open_to_work</mark>
+<b>class</b> <u>NataliaMardare</u>:
+    role         = <s>"Python Developer &amp; Data Analyst"</s>
+    years_exp    = <em>12</em>
+    python_hours = <em>496</em>
+    languages    = <em>7</em>
 
-      <section id="projects" class="band alt">
-        <div class="wrap">
-          <h2 class="title" data-i18n="projects_title">Progetti in evidenza</h2>
-          <p class="intro" data-i18n="projects_lead">Progetti pubblicati su GitHub, con codice e documentazione consultabili.</p>
-          <div class="filters">
-<button type="button" data-filter="all" aria-pressed="true"><span data-i18n="filter_all">Tutti</span> <small></small></button>
-<button type="button" data-filter="python" aria-pressed="false"><span>Python</span> <small></small></button>
-<button type="button" data-filter="data" aria-pressed="false"><span data-i18n="filter_data">Dati</span> <small></small></button>
-<button type="button" data-filter="web" aria-pressed="false"><span>Web</span> <small></small></button>
-<button type="button" data-filter="security" aria-pressed="false"><span data-i18n="filter_security">Sicurezza</span> <small></small></button>
-          </div>
-          <div class="projects-grid">
-          <article class="project-card featured" data-tags="data web">
-            <a class="shot" href="https://nataliamardare4.github.io/dca-italy-dashboard/" target="_blank" rel="noopener noreferrer">
-              <img src="assets/dca-dashboard.jpg" alt="DCA Italy Data Monitor" width="1568" height="616" />
-            </a>
-            <div class="featured-body">
-            <p class="flag" data-i18n="featured">Progetto in evidenza</p>
-            <div class="project-header">
-              <span class="project-tag">HTML/JS • GitHub Pages</span>
-              <div class="project-links">
-                <a href="https://nataliamardare4.github.io/dca-italy-dashboard/" target="_blank" rel="noopener noreferrer">Live ↗</a>
-                <span aria-hidden="true"> • </span>
-                <a href="https://github.com/nataliamardare4/dca-italy-dashboard" target="_blank" rel="noopener noreferrer">Repo ↗</a>
-              </div>
-            </div>
-            <h3>DCA Italy Dashboard</h3>
-            <p data-i18n="dca_desc">
-              Dashboard interattiva per simulazione e analisi DCA sull'Italia, pubblicata su GitHub Pages e allineata all'hub <code>data-analytics-portfolio</code>.
-            </p>
-          </div>
-          </article>
-<article class="project-card" data-tags="python security">
-            <div class="project-header">
-              <span class="project-tag"
-                >Flask &bull; SQLite3 &bull; Jinja2 &bull; Security</span
-              >
-              <div class="project-links">
-                <a
-                  href="https://github.com/nataliamardare4/laboratory-web-flask"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Repo &nearr;</a
-                >
-                &bull;
-                <a
-                  href="https://github.com/nataliamardare4/laboratory-web-flask/blob/main/docs/project-presentation.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >PDF &nearr;</a
-                >
-              </div>
-            </div>
-            <h3>Lab Web Flask</h3>
-            <p data-i18n="proj_flask">
-              Applicazione web To-Do List con pattern PRG, query
-              <code>sqlite3</code> parametrizzate (<code>?</code>) anti-SQLi,
-              auto-escaping <code>Jinja2</code> anti-XSS, response headers HTTP
-              parametrizzati in <code>config.py</code> e stile CSS dark tech.
-            </p>
-          </article>
-<article class="project-card" data-tags="python data security">
-            <div class="project-header">
-              <span class="project-tag"
-                >Python &bull; Pandas &bull; pytest &bull; HMAC-SHA256</span
-              >
-              <div class="project-links">
-                <a
-                  href="https://github.com/nataliamardare4/search-blindspot-lab"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Repo &nearr;</a
-                >
-                &bull;
-                <a
-                  href="https://github.com/nataliamardare4/search-blindspot-lab/blob/main/reports/regime_comparison.md"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Report &nearr;</a
-                >
-              </div>
-            </div>
-            <h3>Search Blindspot Lab</h3>
-            <p data-i18n="proj_blindspot">
-              Toolkit di audit e confronto regimi su serie temporali di ricerca
-              (<code>GLOBAL</code> vs <code>IT</code>). Implementa
-              pseudonimizzazione HMAC-SHA256 (<code>s_*</code>), guardrail
-              contro somme raw cross-source, stati di copertura espliciti
-              (<code>unavailable_by_design</code>) e 13 test
-              <code>pytest</code>.
-            </p>
-          </article>
-<article class="project-card" data-tags="python">
-            <div class="project-header">
-              <span class="project-tag">Python &bull; OOP &bull; CLI</span>
-              <div class="project-links">
-                <a
-                  href="https://github.com/nataliamardare4/gestionale-ristorante"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Repo &nearr;</a
-                >
-              </div>
-            </div>
-            <h3>Gestionale Ristorante</h3>
-            <p data-i18n="proj_resto">
-              Applicazione gestionale modulare da riga di comando con
-              architettura a livelli (<code>models</code>,
-              <code>services</code>, <code>cli</code>, <code>utils</code>,
-              <code>data</code>), gestione eccezioni di dominio e suite di test
-              automatici.
-            </p>
-          </article>
-<article class="project-card" data-tags="python security">
-            <div class="project-header">
-              <span class="project-tag"
-                >Python &bull; SQLite &bull; Werkzeug</span
-              >
-              <div class="project-links">
-                <a
-                  href="https://github.com/nataliamardare4/fuzzy-spiaggia-lab"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Repo &nearr;</a
-                >
-              </div>
-            </div>
-            <h3>Fuzzy Spiaggia</h3>
-            <p data-i18n="proj_spiaggia">
-              Applicazione CLI a strati per prenotazioni beach club con
-              autenticazione e hashing password tramite Werkzeug, ruoli (<code
-                >admin</code
-              >
-              / <code>user</code>), controllo disponibilità ed eccezioni di
-              dominio.
-            </p>
-          </article>
-<article class="project-card" data-tags="web">
-            <div class="project-header">
-              <span class="project-tag"
-                >HTML5 &bull; CSS3 &bull; Grid &amp; Flexbox</span
-              >
-              <div class="project-links">
-                <a
-                  href="https://github.com/nataliamardare4/webtraining"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Repo &nearr;</a
-                >
-              </div>
-            </div>
-            <h3>WebTraining</h3>
-            <p data-i18n="proj_webtraining">
-              Sito web multipagina in stile dark-tech dedicato all'apprendimento
-              pratico dello sviluppo web, con logo SVG personalizzato, badge di
-              livello, form di iscrizione, footer interattivo e sfondo binario
-              animato (<code>giphy.gif</code>).
-            </p>
-          </article>
-<article class="project-card" data-tags="python data">
-            <div class="project-header">
-              <span class="project-tag">Data Quality &bull; Jupyter</span>
-              <div class="project-links">
-                <a
-                  href="https://github.com/nataliamardare4/eu-air-quality-profiling"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Repo &nearr;</a
-                >
-              </div>
-            </div>
-            <h3>EU Air Quality Profiling</h3>
-            <p data-i18n="proj_air">
-              Analisi di profiling e validazione su griglie interpolate della
-              qualità dell’aria in Europa (PM2.5, NO2, O3) con controlli di
-              integrità e pulizia dei dati.
-            </p>
-          </article>
-<article class="project-card" data-tags="data">
-            <div class="project-header">
-              <span class="project-tag">Analytics &bull; Europe</span>
-              <div class="project-links">
-                <a
-                  href="https://github.com/nataliamardare4/eu-cities-profiling"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Repo &nearr;</a
-                >
-              </div>
-            </div>
-            <h3>EU Cities Profiling</h3>
-            <p data-i18n="proj_cities">
-              Valutazione sistematica della qualità dei dati sulle capitali
-              europee con identificazione di anomalie, valori mancanti e
-              metriche comparative.
-            </p>
-          </article>
-<article class="project-card" data-tags="data python">
-            <div class="project-header">
-              <span class="project-tag">Portfolio Hub</span>
-              <div class="project-links">
-                <a
-                  href="https://github.com/nataliamardare4/data-analytics-portfolio"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Repo &nearr;</a
-                >
-              </div>
-            </div>
-            <h3>Data Analytics Portfolio</h3>
-            <p data-i18n="proj_hub">
-              Indice centrale dei progetti di analisi dati, dashboard e notebook
-              esplorativi sviluppati in Python, SQL e Tableau.
-            </p>
-          </article>
-          </div>
-        </div>
-      </section>
+    <mark>@property</mark>
+    <b>def</b> <u>learning</u>(self):
+        <b>return</b> [<s>"Claude Academy"</s>]
 
-      <section id="areas" class="band">
-        <div class="wrap">
-          <h2 class="title" data-i18n="areas_title">Aree di lavoro</h2>
-          <p class="intro" data-i18n="areas_lead">Tre ambiti, ciascuno documentato dai progetti qui sopra.</p>
-          <div class="skills-grid">
-<article class="area"><span class="num">01</span><h3 data-i18n="skill_sw_title">Software &amp; Backend</h3><p data-i18n="area1_text">Applicazioni web e CLI in Python con architettura a livelli e test automatici.</p></article>
-<article class="area"><span class="num">02</span><h3 data-i18n="skill_data_title">Data &amp; Business Analytics</h3><p data-i18n="area2_text">Profiling e controllo qualità dei dati, analisi esplorative e dashboard.</p></article>
-<article class="area"><span class="num">03</span><h3 data-i18n="filter_security">Sicurezza</h3><p data-i18n="area3_text">Query parametrizzate, auto-escaping, hashing delle password e pseudonimizzazione.</p></article>
-          </div>
-        </div>
-      </section>
-
-      <section id="skills" class="band alt">
-        <div class="wrap">
-          <h2 class="title" data-i18n="skills_title">Core Stack &amp; Skills</h2>
-          <p class="intro" data-i18n="skills_lead">Strumenti e tecnologie che uso.</p>
-          <div class="skills-grid">
-          <div class="skill-card">
-            <h3 data-i18n="skill_sw_title">Software &amp; Backend</h3>
-            <div class="tags">
-              <span>Python (OOP)</span>
-              <span>Django</span>
-              <span>Rust</span>
-              <span>CLI &amp; Flask</span>
-              <span>SQLite3</span>
-              <span>Git &amp; GitHub</span>
-              <span>Testing</span>
-              <span>HTML5 / CSS3</span>
-            </div>
-          </div>
-
-          <div class="skill-card">
-            <h3 data-i18n="skill_data_title">Data &amp; Business Analytics</h3>
-            <div class="tags">
-              <span>SQL &amp; BigQuery</span>
-              <span>Data Profiling</span>
-              <span>Tableau Public</span>
-              <span>Google Analytics 4</span>
-              <span>Excel / CSV</span>
-            </div>
-          </div>
-
-          <div class="skill-card">
-            <h3 data-i18n="skill_sec_title">Security, AI &amp; Languages</h3>
-            <div class="tags">
-              <span>Cybersecurity</span>
-              <span>Web Security &amp; Headers</span>
-              <span>Generative AI</span>
-              <span data-i18n="tag_langs">7 Languages</span>
-              <span>Revenue &amp; Ops</span>
-            </div>
-          </div>
-        </div>
-        </div>
-      </section>
-
-      <section id="profile" class="band">
-        <div class="wrap profile">
-          <div><h2 class="title" data-i18n="profile_title">Un percorso che unisce economia e tecnologia.</h2><p class="lead" data-i18n="bio"></p></div>
-          <dl class="card">
-            <dt data-i18n="fact_edu">Formazione</dt><dd data-i18n="fact_edu_v">Laurea in Economia</dd>
-            <dt data-i18n="fact_bg">Esperienza</dt><dd data-i18n="fact_bg_v">Amministrazione e hospitality di alto livello</dd>
-            <dt data-i18n="fact_lang">Lingue</dt><dd data-i18n="tag_langs">7 Lingue</dd>
-          </dl>
-        </div>
-      </section>
-
-      <section id="contact" class="band alt">
-        <div class="wrap contact">
-          <h2 class="title" data-i18n="contact_title">Parliamo del tuo progetto o della tua posizione aperta.</h2>
-          <p class="intro" data-i18n="contact_text">Scrivimi su LinkedIn oppure esplora il codice su GitHub.</p>
-          <div class="cta-group">
-            <a class="btn btn-primary" href="https://www.linkedin.com/in/nataliamardare" target="_blank" rel="noopener noreferrer" data-i18n="cta_linkedin">LinkedIn</a>
-            <a class="btn btn-secondary" href="https://github.com/nataliamardare4" target="_blank" rel="noopener noreferrer" data-i18n="cta_github">GitHub Profile</a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer"><p data-i18n="footer">&copy; 2026 Natalia Mardare</p></footer>
-    <script src="script.js"></script>
-  </body>
-</html>
+    <b>def</b> <u>solve</u>(self, problem):
+        data = self.<u>profile</u>(problem)
+        <b>return</b> self.<u>explain</u>(data)<span class="cursor"></span></code></pre></div></div>
+<div class="wrap"><div id="metrics" class="metrics"><div><strong>12+</strong><span>years of professional experience</span></div><div><strong>496</strong><span>hours of Python &amp; full-stack training</span></div><div><strong>7</strong><span>languages</span></div><div><strong>35</strong><span>certificates</span></div></div><div class="charts"><figure><figcaption data-t="viz_topics">Projects by topic</figcaption><div class="ring"><div id="v1"><svg viewBox="-102 -102 204 204" role="img" aria-label="Projects by topic"><g transform="rotate(-90)"><circle r="90" class="track"></circle><circle r="90" class="arc" style="stroke:var(--a1);--c:565.4866776461628;--o:188.4955592153876" stroke-dasharray="565.4866776461628"></circle><circle r="70" class="track"></circle><circle r="70" class="arc" style="stroke:var(--a2);--c:439.822971502571;--o:195.47687622336488" stroke-dasharray="439.822971502571"></circle><circle r="50" class="track"></circle><circle r="50" class="arc" style="stroke:#ff7ab6;--c:314.1592653589793;--o:209.43951023931956" stroke-dasharray="314.1592653589793"></circle><circle r="30" class="track"></circle><circle r="30" class="arc" style="stroke:#f5a524;--c:188.49555921538757;--o:125.66370614359172" stroke-dasharray="188.49555921538757"></circle></g><text y="8">.py</text></svg></div><ul id="legend"><li style="--k:var(--a1)">Python <b>6/9</b></li><li style="--k:var(--a2)">Data <b>5/9</b></li><li style="--k:#ff7ab6">Security <b>3/9</b></li><li style="--k:#f5a524">Web <b>3/9</b></li></ul></div></figure><figure><figcaption data-t="viz_years">Certificates by year</figcaption><div id="v2"><p class="row"><span>2022</span><i style="--w:6.25%"></i><b>1</b></p><p class="row"><span>2024</span><i style="--w:100%"></i><b>16</b></p><p class="row"><span>2025</span><i style="--w:62.5%"></i><b>10</b></p><p class="row"><span>2026</span><i style="--w:43.75%"></i><b>7</b></p></div></figure></div></div>
+<section id="s-skills" class="wrap"><h2 data-t="skills_h">What I bring to a team</h2><div id="skills" class="grid4"><article class="skill"><h3>Programming</h3><p>Layered web and CLI apps with tests</p><ul><li>Python (OOP)</li><li>Flask</li><li>SQLAlchemy</li><li>Django</li><li>Rust</li><li>Tkinter</li><li>pytest</li><li>Git &amp; GitHub</li></ul></article><article class="skill"><h3>Data &amp; visualization</h3><p>From raw files to clear, checked results</p><ul><li>SQL</li><li>BigQuery</li><li>Pandas</li><li>Jupyter</li><li>Tableau</li><li>Google Analytics 4</li><li>Excel</li></ul></article><article class="skill"><h3>AI skills</h3><p>Practical, responsible use of generative AI</p><ul><li>Generative AI</li><li>AI literacy</li><li>GenAI in security</li><li>AI &amp; sales automation</li></ul></article><article class="skill"><h3>Security</h3><p>Secure-by-default habits</p><ul><li>Cybersecurity risk</li><li>Data privacy</li><li>SQLi / XSS protection</li><li>Password hashing</li></ul></article></div></section>
+<section id="s-projects" class="wrap"><h2 data-t="projects_h">Proof in code</h2><div id="filters" class="filters"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="python" aria-pressed="false">Python</button><button type="button" data-f="data" aria-pressed="false">Data</button><button type="button" data-f="web" aria-pressed="false">Web</button><button type="button" data-f="security" aria-pressed="false">Security</button></div><div id="projects" class="pgrid"><article class="project"><figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="media/dca.png"><img src="media/dca.gif" alt="DCA Italy Dashboard demo" width="800" height="450" loading="lazy"></picture><figcaption>Result: 60 months of Italian search interest in eating disorders, readable at a glance.</figcaption></figure><p class="stack">HTML/JS · GitHub Pages</p><h3>DCA Italy Dashboard</h3><p>Bilingual dashboard on Italian search interest in eating disorders (DCA), built on Google Trends exports and an official ISS snapshot.</p>
+     <p class="links"><a href="https://nataliamardare4.github.io/dca-italy-dashboard/" target="_blank" rel="noopener noreferrer">Live ↗</a><a href="https://github.com/nataliamardare4/dca-italy-dashboard" target="_blank" rel="noopener noreferrer">Repo ↗</a></p></article><article class="project"><figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="media/blindspot.png"><img src="media/blindspot.gif" alt="Search Blindspot Lab demo" width="800" height="450" loading="lazy"></picture><figcaption>Result: one series diverges between Italy and the world in 14 of 61 months.</figcaption></figure><p class="stack">Python · Pandas · pytest · HMAC</p><h3>Search Blindspot Lab</h3><p>Audit and regime-comparison toolkit for search demand time series (<code>GLOBAL</code> vs <code>IT</code>). Implements HMAC-SHA256 pseudonymization (<code>s_*</code>), cross-source raw-sum guardrails, explicit coverage states (<code>unavailable_by_design</code>), and 13 <code>pytest</code> tests.</p>
+     <p class="links"><a href="https://github.com/nataliamardare4/search-blindspot-lab" target="_blank" rel="noopener noreferrer">Repo ↗</a></p></article><article class="project"><figure><picture><source media="(prefers-reduced-motion: reduce)" srcset="media/restaurant.png"><img src="media/restaurant.gif" alt="Gestionale Ristorante demo" width="800" height="450" loading="lazy"></picture><figcaption>Result: a full order cycle, from opening a table to payment, with automatic totals.</figcaption></figure><p class="stack">Python · OOP · CLI</p><h3>Gestionale Ristorante</h3><p>Modular CLI restaurant management app with layered architecture (<code>models</code>, <code>services</code>, <code>cli</code>, <code>utils</code>, <code>data</code>), domain exceptions, and automated tests.</p>
+     <p class="links"><a href="https://github.com/nataliamardare4/gestionale-ristorante" target="_blank" rel="noopener noreferrer">Repo ↗</a></p></article><article class="project"><p class="stack">Flask · SQLite3 · Jinja2</p><h3>Lab Web Flask</h3><p>To-Do web app using PRG pattern, parameterized <code>sqlite3</code> queries (<code>?</code>) against SQLi, <code>Jinja2</code> auto-escaping against XSS, configurable HTTP headers in <code>config.py</code>, and dark-tech CSS.</p>
+     <p class="links"><a href="https://github.com/nataliamardare4/laboratory-web-flask" target="_blank" rel="noopener noreferrer">Repo ↗</a></p></article><article class="project"><p class="stack">Data Quality · Jupyter</p><h3>EU Air Quality Profiling</h3><p>Profiling and validation of interpolated European air-quality grids (PM2.5, NO2, O3) with integrity and cleaning checks.</p>
+     <p class="links"><a href="https://github.com/nataliamardare4/eu-air-quality-profiling" target="_blank" rel="noopener noreferrer">Repo ↗</a></p></article><article class="project"><p class="stack">Analytics · Europe</p><h3>EU Cities Profiling</h3><p>Systematic data-quality evaluation across European capitals covering anomalies, missing values, and comparative metrics.</p>
+     <p class="links"><a href="https://github.com/nataliamardare4/eu-cities-profiling" target="_blank" rel="noopener noreferrer">Repo ↗</a></p></article><article class="project"><p class="stack">Python · SQL · Tableau</p><h3>Data Analytics Portfolio</h3><p>Central hub for analytics projects, dashboards, and exploratory notebooks built with Python, SQL, and Tableau.</p>
+     <p class="links"><a href="https://github.com/nataliamardare4/data-analytics-portfolio" target="_blank" rel="noopener noreferrer">Repo ↗</a></p></article><article class="project"><p class="stack">Python · SQLite · Werkzeug</p><h3>Fuzzy Spiaggia</h3><p>Layered CLI beach-club booking app with Werkzeug password hashing, roles (<code>admin</code> / <code>user</code>), availability checks, and domain exceptions.</p>
+     <p class="links"><a href="https://github.com/nataliamardare4/fuzzy-spiaggia-lab" target="_blank" rel="noopener noreferrer">Repo ↗</a></p></article><article class="project"><p class="stack">HTML5 · CSS3</p><h3>WebTraining</h3><p>Multi-page dark-tech web learning site with custom SVG logo, level badges, sign-up form, interactive footer, and animated binary background (<code>giphy.gif</code>).</p>
+     <p class="links"><a href="https://github.com/nataliamardare4/webtraining" target="_blank" rel="noopener noreferrer">Repo ↗</a></p></article></div></section>
+<section id="s-road" class="wrap"><h2 data-t="road_h">In progress &amp; next goals</h2><div id="road" class="grid4"><article class="soft road now"><span>In progress</span><h3>Claude Academy</h3><p>Working with AI models: prompting and AI-assisted workflows.</p></article><article class="soft road next"><span>Goal</span><h3>LLM app project</h3><p>A small tested app using an LLM API, published on GitHub.</p></article><article class="soft road next"><span>Goal</span><h3>Advanced SQL &amp; Power BI</h3><p>Window functions, data modelling and a business dashboard.</p></article><article class="soft road next"><span>Goal</span><h3>FastAPI · Docker · CI/CD</h3><p>A REST API that is containerised and tested automatically.</p></article></div></section>
+<section id="s-soft" class="wrap"><h2 data-t="soft_h">Soft skills, backed by experience</h2><div id="soft" class="grid3"><article class="soft"><h3>Customer assistance</h3><p>Front office and guest care in premium hospitality, in several languages.</p></article><article class="soft"><h3>Analytical mind</h3><p>Economics, budgets and reporting; today data-quality checks before conclusions.</p></article><article class="soft"><h3>Problem solving under pressure</h3><p>Calm handling of exceptions and challenging customers.</p></article><article class="soft"><h3>Organisation &amp; detail</h3><p>Records, reports, contracts, bookings and cash operations.</p></article><article class="soft"><h3>Teamwork &amp; leadership</h3><p>Led five business developers; trained dining-room staff and planned shifts.</p></article><article class="soft"><h3>Multilingual communication</h3><p>Clear explanations for guests, clients and colleagues.</p></article></div></section>
+<section id="s-lang" class="wrap"><h2 data-t="lang_h">Languages</h2><ul id="langs" class="langs"><li><b>Romanian</b><span>Native</span><i class="dots" aria-hidden="true"><em class="on"></em><em class="on"></em><em class="on"></em><em class="on"></em><em class="on"></em></i></li><li><b>Italian</b><span>C1 · CELI 4</span><i class="dots" aria-hidden="true"><em class="on"></em><em class="on"></em><em class="on"></em><em class="on"></em><em class=""></em></i></li><li><b>English</b><span>C1 (CEFR)</span><i class="dots" aria-hidden="true"><em class="on"></em><em class="on"></em><em class="on"></em><em class="on"></em><em class=""></em></i></li><li><b>French</b><span>Fluent</span><i class="dots" aria-hidden="true"><em class="on"></em><em class="on"></em><em class="on"></em><em class="on"></em><em class=""></em></i></li><li><b>Russian</b><span>Fluent</span><i class="dots" aria-hidden="true"><em class="on"></em><em class="on"></em><em class="on"></em><em class="on"></em><em class=""></em></i></li><li><b>German</b><span>Intermediate</span><i class="dots" aria-hidden="true"><em class="on"></em><em class="on"></em><em class="on"></em><em class=""></em><em class=""></em></i></li><li><b>Portuguese</b><span>Intermediate</span><i class="dots" aria-hidden="true"><em class="on"></em><em class="on"></em><em class="on"></em><em class=""></em><em class=""></em></i></li></ul></section>
+<section id="s-exp" class="wrap"><details class="fold"><summary><h2 data-t="exp_h">Experience &amp; education</h2><small data-t="open_hint">click to open</small></summary><ol id="exp" class="timeline"><li><time>2024 →</time><div><b>Front Desk Receptionist</b><span>Bagni Fiore, Paraggi</span></div></li><li><time>2024–25</time><div><b>Administrative operator (apprenticeship)</b><span>FORMA, Chiavari</span></div></li><li><time>2023</time><div><b>Front waiter</b><span>Langosteria, Paraggi</span></div></li><li><time>2020–23</time><div><b>Restaurant manager &amp; digital marketing</b><span>Bella Napoli, Rapallo</span></div></li><li><time>2016–18</time><div><b>Social media manager (freelance)</b><span>Chișinău</span></div></li><li><time>2014–15</time><div><b>Senior specialist: budgets &amp; reporting</b><span>Consiliul Raional Leova</span></div></li><li><time>2014</time><div><b>Key Account Manager</b><span>FPC Rogob</span></div></li><li><time>2013–14</time><div><b>Senior Economist</b><span>Victoriabank</span></div></li><li><time>2008–10</time><div><b>Commercial Manager</b><span>Sandalini Company</span></div></li><li><time>2006–08</time><div><b>Key Account Sales Manager</b><span>Coca-Cola Hellenic</span></div></li><li><time>1997–02</time><div><b>Degree in Economics</b><span>Academy of Economic Studies of Moldova</span></div></li></ol></details></section>
+<section id="s-end" class="wrap end"><div><h2 data-t="contact_h">Let’s talk about your open role.</h2><p class="ctas"><button type="button" class="btn" id="share" data-t="share">Share page</button><a class="btn main" href="https://www.linkedin.com/in/nataliamardare" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="https://github.com/nataliamardare4" target="_blank" rel="noopener noreferrer">GitHub</a></p></div>
+<aside class="certbox"><h2 data-t="cert_h">Certificates</h2><div id="certs"><details><summary>Data &amp; programming <small>13</small></summary>
+    <ol><li><time>2026</time><div><b>Python Programmer · 248 h</b><span>Forma.Temp</span></div></li><li><time>2026</time><div><b>Full Stack Developer, Python &amp; Rust · 248 h</b><span>Forma.Temp</span></div></li><li><time>2026</time><div><b>Google Data Analytics Professional Certificate</b><span>Google · Credly · <a href="https://www.credly.com/badges/0544459f-8891-4731-b8c6-9955837bbb5e" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2026</time><div><b>Google Data Analytics Capstone</b><span>Google · <a href="https://www.coursera.org/account/accomplishments/records/X59SQN40J2RC" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2026</time><div><b>Introduction to Data Analysis Using Python</b><span>Google · <a href="https://www.coursera.org/account/accomplishments/verify/1MNLPM30UXSK" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2026</time><div><b>Share Data Through the Art of Visualization</b><span>Google · Coursera · <a href="https://www.coursera.org/account/accomplishments/records/MMSTHYGHE54M" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2025</time><div><b>Analyze Data to Answer Questions</b><span>Google · Coursera · <a href="https://www.coursera.org/account/accomplishments/records/CXWO8JAKI356" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2025</time><div><b>Prepare Data for Exploration</b><span>Google · Coursera · <a href="https://www.coursera.org/account/accomplishments/records/YVA1FOVZ1HBR" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2025</time><div><b>Ask Questions to Make Data-Driven Decisions</b><span>Google · Coursera · <a href="https://www.coursera.org/account/accomplishments/records/JI0T5L8KCQV3" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2025</time><div><b>Foundations: Data, Data, Everywhere</b><span>Google · Coursera · <a href="https://www.coursera.org/account/accomplishments/records/2DSAQ4FELJA3" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2025</time><div><b>SQL Basics in MySQL and SQL Server</b><span>Accademia Domani · <a href="https://accademiadomani.org/studenti/pluginfile.php/1/tool_certificate/issues/1737525245/8300330493NM.pdf" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2025</time><div><b>Google Analytics Certification</b><span>Google Skillshop · <a href="https://skillshop.credential.net/f9fc2b9b-367a-46fc-8c44-b096b6672c98" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time></time><div><b>Data Science &amp; Analytics</b><span>HP · <a href="https://drive.google.com/file/d/1IYJYnSLzCGycttqnAv-ONtyuskICh9Dr/view" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li></ol></details><details><summary>AI &amp; security <small>4</small></summary>
+    <ol><li><time>2026</time><div><b>Enterprise Cybersecurity Strategies</b><span>Academia Portugal Digital · NAU · <a href="https://lms.nau.edu.pt/certificates/0e08c794da4f4461a5dcf9e3101e6578" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2025</time><div><b>Sales Strategy: Using AI and Automation</b><span>LinkedIn Learning · <a href="https://www.linkedin.com/learning/certificates/0563e11e6b1a2dc179424cb01366c9a0fbd6c285104de7097a563487f2d065e5/" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2024</time><div><b>Career Essentials in Generative AI</b><span>Microsoft · LinkedIn · <a href="https://drive.google.com/file/d/1O_Wb7u8r5sskbVIyb77pT8SBoG8BzNZk/view" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2024</time><div><b>Build AI Literacy as a Business Leader</b><span>NASBA · <a href="https://lnkd.in/dJqKF_RK" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li></ol></details><details><summary>Languages <small>2</small></summary>
+    <ol><li><time>2025</time><div><b>English proficiency test (C1)</b><span>Testizer · <a href="https://testizer.com/certificate/305460691d93769975d.pdf" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2022</time><div><b>Italian C1 · CELI 4</b><span>Università per Stranieri di Perugia</span></div></li></ol></details><details><summary>Customer service &amp; business <small>16</small></summary>
+    <ol><li><time>2025</time><div><b>Administrative Operator (EQF 3)</b><span>FORMA</span></div></li><li><time>2025</time><div><b>Inside LVMH: Operations, Retail &amp; Client Experience</b><span>LVMH</span></div></li><li><time>2024</time><div><b>Receptionist (EQF 3)</b><span>ALFA Liguria</span></div></li><li><time>2024</time><div><b>Customer Service Professional Certificate</b><span>Zendesk · <a href="https://drive.google.com/file/d/1R1a5S_i1A_h6LwqAxaGA9SaiQFC_3407/view" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2024</time><div><b>Customer Service: Problem-Solving and Troubleshooting</b><span>NASBA · <a href="https://drive.google.com/file/d/1KAhASUPv2zM-YlVJj3QwQ1sUJR9z5a-P/view" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2024</time><div><b>Building Rapport with Customers</b><span>NASBA · <a href="https://drive.google.com/file/d/1MaOflVMBxZsxYQgZ6khsOUU2qcImp-D9/view" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2024</time><div><b>Creating a Positive Customer Experience</b><span>LinkedIn Learning · <a href="https://drive.google.com/file/d/1nKK2uJLdo1TMpWm6nyytC0KFn26_cUeL/view" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2024</time><div><b>Customer service: problem solving (IT)</b><span>LinkedIn Learning · <a href="https://drive.google.com/file/d/1jzh1Nh_FzC3AduoyWFcM0R7Y9He9AsJ7/view" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2024</time><div><b>Business Etiquette: Phone, Email and Text</b><span>LinkedIn Learning · <a href="https://drive.google.com/file/d/1jwZsNu5k3YOH2etmLDZuaqXF8ESp01-C/view" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2024</time><div><b>Writing Customer Service Emails</b><span>PMI · <a href="https://drive.google.com/file/d/1jjRaQOFntjYWuSmygOssAmTjqEnXYVi5/view" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2024</time><div><b>Serving Customers Using Social Media</b><span>LinkedIn Learning · <a href="https://drive.google.com/file/d/1N8xP7Ax6R6wbpkQ2lUAXUH4qJKRimSnO/view" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2024</time><div><b>Handling Abusive Customers</b><span>LinkedIn Learning · <a href="https://drive.google.com/file/d/1MrpL6FcxDLFpILRtq35mOTZJePazeJAC/view" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2024</time><div><b>Customer Service Fundamentals for Hospitality</b><span>LinkedIn Learning · <a href="https://drive.google.com/file/d/1LtFs9coe-WUb2VT1VSNxTS_uGSPYtqlG/view" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2024</time><div><b>Positive Conversations with Challenging Customers</b><span>LinkedIn Learning · <a href="https://drive.google.com/file/d/1N36PX_jcLixavP5jjcMj55228z7gDoC-/view" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2024</time><div><b>Call Control Strategies</b><span>LinkedIn Learning · <a href="https://drive.google.com/file/d/1a76rvLLUc55y4jOEKYVleBM25qHfSyHt/view" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li><li><time>2024</time><div><b>Human Skills for Managers Professional Certificate</b><span>LinkedIn Learning · <a href="https://www.linkedin.com/learning/certificates/2234aebeb4006f5666dec578bed2bca8864f841b5c6d26697711217e89b9aef6/" target="_blank" rel="noopener noreferrer">View ↗</a></span></div></li></ol></details></div></aside></section>
+</main><footer>© 2026 Natalia Mardare</footer>
+<script src="data.js"></script><script src="app.js"></script><script src="extras.js"></script>
+</body></html>
