@@ -22,7 +22,7 @@ Economics graduate with 12+ years of professional experience, 496 hours of Pytho
 - [WebTraining](https://github.com/nataliamardare4/webtraining): Multi-page dark-tech web learning site with custom SVG logo, level badges, sign-up form, interactive footer, and animated binary background (`giphy.gif`).
 
 ## Languages
-Romanian (Native), Italian (C1 · CELI 4), English (C1 (CEFR)), French (Fluent), Russian (Fluent), German (Intermediate), Portuguese (Intermediate)
+Romanian (Native or bilingual), Italian (Full professional · C1 CELI 4), English (Full professional · C1), French (Full professional), Russian (Native or bilingual), German (Limited working), Portuguese (Professional working)
 
 ## Links
 - [CV](https://nataliamardare4.github.io/cv.html)

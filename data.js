@@ -757,13 +757,13 @@ const DATA = {
     "ru": "Румынский"
    },
    "l": {
-    "en": "Native",
-    "it": "Madrelingua",
-    "fr": "Langue maternelle",
-    "de": "Muttersprache",
-    "pt": "Nativo",
-    "ro": "Maternă",
-    "ru": "Родной"
+    "en": "Native or bilingual",
+    "it": "Madrelingua o bilingue",
+    "fr": "Langue maternelle ou bilingue",
+    "de": "Muttersprache oder zweisprachig",
+    "pt": "Nativo ou bilíngue",
+    "ro": "Maternă sau bilingvă",
+    "ru": "Родной или двуязычный"
    },
    "v": 5
   },
@@ -778,13 +778,13 @@ const DATA = {
     "ru": "Итальянский"
    },
    "l": {
-    "en": "C1 · CELI 4",
-    "it": "C1 · CELI 4",
-    "fr": "C1 · CELI 4",
-    "de": "C1 · CELI 4",
-    "pt": "C1 · CELI 4",
-    "ro": "C1 · CELI 4",
-    "ru": "C1 · CELI 4"
+    "en": "Full professional · C1 CELI 4",
+    "it": "Professionale completa · C1 CELI 4",
+    "fr": "Compétence professionnelle complète · C1 CELI 4",
+    "de": "Verhandlungssicher · C1 CELI 4",
+    "pt": "Profissional avançado · C1 CELI 4",
+    "ro": "Profesional avansat · C1 CELI 4",
+    "ru": "Свободно, профессиональный · C1 CELI 4"
    },
    "v": 4
   },
@@ -799,13 +799,13 @@ const DATA = {
     "ru": "Английский"
    },
    "l": {
-    "en": "C1 (CEFR)",
-    "it": "C1 (CEFR)",
-    "fr": "C1 (CEFR)",
-    "de": "C1 (CEFR)",
-    "pt": "C1 (CEFR)",
-    "ro": "C1 (CEFR)",
-    "ru": "C1 (CEFR)"
+    "en": "Full professional · C1",
+    "it": "Professionale completa · C1",
+    "fr": "Compétence professionnelle complète · C1",
+    "de": "Verhandlungssicher · C1",
+    "pt": "Profissional avançado · C1",
+    "ro": "Profesional avansat · C1",
+    "ru": "Свободно, профессиональный · C1"
    },
    "v": 4
   },
@@ -820,13 +820,13 @@ const DATA = {
     "ru": "Французский"
    },
    "l": {
-    "en": "Fluent",
-    "it": "Fluente",
-    "fr": "Courant",
-    "de": "Fließend",
-    "pt": "Fluente",
-    "ro": "Fluent",
-    "ru": "Свободно"
+    "en": "Full professional",
+    "it": "Professionale completa",
+    "fr": "Compétence professionnelle complète",
+    "de": "Verhandlungssicher",
+    "pt": "Profissional avançado",
+    "ro": "Profesional avansat",
+    "ru": "Свободно, профессиональный"
    },
    "v": 4
   },
@@ -841,15 +841,15 @@ const DATA = {
     "ru": "Русский"
    },
    "l": {
-    "en": "Fluent",
-    "it": "Fluente",
-    "fr": "Courant",
-    "de": "Fließend",
-    "pt": "Fluente",
-    "ro": "Fluent",
-    "ru": "Свободно"
+    "en": "Native or bilingual",
+    "it": "Madrelingua o bilingue",
+    "fr": "Langue maternelle ou bilingue",
+    "de": "Muttersprache oder zweisprachig",
+    "pt": "Nativo ou bilíngue",
+    "ro": "Maternă sau bilingvă",
+    "ru": "Родной или двуязычный"
    },
-   "v": 4
+   "v": 5
   },
   {
    "n": {
@@ -862,15 +862,15 @@ const DATA = {
     "ru": "Немецкий"
    },
    "l": {
-    "en": "Intermediate",
-    "it": "Intermedio",
-    "fr": "Intermédiaire",
-    "de": "Mittelstufe",
-    "pt": "Intermediário",
-    "ro": "Intermediar",
-    "ru": "Средний"
+    "en": "Limited working",
+    "it": "Professionale limitata",
+    "fr": "Compétence professionnelle limitée",
+    "de": "Eingeschränkt berufstauglich",
+    "pt": "Profissional limitado",
+    "ro": "Profesional limitat",
+    "ru": "Ограниченный рабочий"
    },
-   "v": 3
+   "v": 2
   },
   {
    "n": {
@@ -883,13 +883,13 @@ const DATA = {
     "ru": "Португальский"
    },
    "l": {
-    "en": "Intermediate",
-    "it": "Intermedio",
-    "fr": "Intermédiaire",
-    "de": "Mittelstufe",
-    "pt": "Intermediário",
-    "ro": "Intermediar",
-    "ru": "Средний"
+    "en": "Professional working",
+    "it": "Professionale",
+    "fr": "Compétence professionnelle",
+    "de": "Berufstauglich",
+    "pt": "Profissional",
+    "ro": "Profesional",
+    "ru": "Профессиональный рабочий"
    },
    "v": 3
   }
