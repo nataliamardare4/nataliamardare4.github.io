@@ -898,13 +898,13 @@ const DATA = {
   {
    "y": "2024 →",
    "t": {
-    "en": "Front Desk Receptionist",
-    "it": "Receptionist front office",
-    "fr": "Réceptionniste",
-    "de": "Rezeptionistin",
-    "pt": "Recepcionista",
-    "ro": "Recepționeră",
-    "ru": "Администратор ресепшн"
+    "en": "Senior Receptionist",
+    "it": "Senior Receptionist",
+    "fr": "Réceptionniste senior",
+    "de": "Senior-Rezeptionistin",
+    "pt": "Recepcionista sénior",
+    "ro": "Recepționeră senior",
+    "ru": "Старший администратор ресепшн"
    },
    "o": "Bagni Fiore, Paraggi"
   },
