@@ -8,7 +8,7 @@ const SITE = {
     maxShown: 6,
     allowLinks: false,     // refuse web addresses in comments
   },
-  securityEnabled: false,  // set to true after the settings are on and checked in GitHub
+  securityEnabled: true,   // checked in GitHub on 2026-12-25
   security: ["Branch protection", "Private vulnerability reporting", "Secret scanning + push protection", "Dependabot", "CodeQL"],
 };
 
