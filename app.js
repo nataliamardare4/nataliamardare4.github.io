@@ -12,6 +12,7 @@ const out = (href, text) => `<a href="${href}" target="_blank" rel="noopener nor
 const fill = (id, list, fn) => (document.getElementById(id).innerHTML = list.map(fn).join(""));
 const topic = (t) => (t === "python" ? "Python" : t === "web" ? "Web" : U(t));
 const allCerts = DATA.certs.flatMap((g) => g.items);
+const techCerts = DATA.certs.filter((g) => ["Data & programming", "AI & security"].includes(g.g.en)).flatMap((g) => g.items);
 
 function renderProjects() {
   fill("projects", DATA.projects.filter((p) => filter === "all" || p.tags.includes(filter)), (p) =>
@@ -51,13 +52,13 @@ function render() {
   $("#lang").value = lang;
   document.querySelectorAll("[data-t]").forEach((e) => (e.textContent = U(e.dataset.t)));
   fill("skills", DATA.skills, (s) => `<article class="skill"><h3>${T(s.t)}</h3><p>${T(s.d)}</p><ul>${s.k.map((k) => `<li>${k}</li>`).join("")}</ul></article>`);
-  fill("road", DATA.road, (r) => `<article class="soft road ${r.s}"><span>${U(r.s)}</span><h3>${T(r.t)}</h3><p>${T(r.d)}</p></article>`);
+  fill("road", DATA.road, (r) => `<article class="soft road ${r.s}"><span>${U(r.s)}</span><h3>${T(r.t)}</h3><p>${T(r.d)}</p>${r.c ? `<p class="done">✓ ${U("done")}: ${out(r.c[1], r.c[0])}</p>` : ""}</article>`);
   fill("soft", DATA.soft, (s) => `<article class="soft"><h3>${T(s.t)}</h3><p>${T(s.d)}</p></article>`);
   fill("langs", DATA.langs, (l) => `<li><b>${T(l.n)}</b><span>${T(l.l)}</span><i class="dots" aria-hidden="true">${[1, 2, 3, 4, 5].map((n) => `<em class="${n <= l.v ? "on" : ""}"></em>`).join("")}</i></li>`);
   fill("exp", DATA.exp, (x) => `<li><time>${x.y}</time><div><b>${T(x.t)}</b><span>${x.o}</span></div></li>`);
   fill("certs", DATA.certs, (g, i) => `<details ${openGroups[i] ? "open" : ""}><summary>${T(g.g)} <small>${g.items.length}</small></summary>
     <ol>${g.items.map(([t, o, y, u]) => `<li><time>${y || ""}</time><div><b>${t}</b><span>${o}${u ? " · " + out(u, U("view")) : ""}</span></div></li>`).join("")}</ol></details>`);
-  fill("metrics", [["12+", "m_years"], [496, "m_hours"], [DATA.langs.length, "m_lang"], [allCerts.length, "m_cert"]],
+  fill("metrics", [["12+", "m_years"], [496, "m_hours"], [DATA.langs.length, "m_lang"], [techCerts.length, "m_cert"]],
     ([n, k]) => `<div><strong>${n}</strong><span>${U(k)}</span></div>`);
   renderProjects();
   drawCharts();

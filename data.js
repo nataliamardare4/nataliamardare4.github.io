@@ -109,13 +109,13 @@ const DATA = {
    "ru": "языков"
   },
   "m_cert": {
-   "en": "certificates",
-   "it": "certificati",
-   "fr": "certificats",
-   "de": "Zertifikate",
-   "pt": "certificados",
-   "ro": "certificate",
-   "ru": "сертификатов"
+   "en": "Data, AI & Security certificates",
+   "it": "certificati in dati, AI e sicurezza",
+   "fr": "certificats en données, IA et sécurité",
+   "de": "Zertifikate: Daten, KI und Sicherheit",
+   "pt": "certificados em dados, IA e segurança",
+   "ro": "certificate în date, AI și securitate",
+   "ru": "сертификатов: данные, ИИ и безопасность"
   },
   "viz_topics": {
    "en": "Projects by topic",
@@ -242,6 +242,15 @@ const DATA = {
    "pt": "Objetivo",
    "ro": "Obiectiv",
    "ru": "Цель"
+  },
+  "done": {
+   "en": "Completed",
+   "it": "Completato",
+   "fr": "Terminé",
+   "de": "Abgeschlossen",
+   "pt": "Concluído",
+   "ro": "Finalizat",
+   "ru": "Завершено"
   },
   "cert_h": {
    "en": "Certificates",
@@ -592,6 +601,7 @@ const DATA = {
    "k": [
     "Generative AI",
     "AI literacy",
+    "Claude Code",
     "GenAI in security",
     "AI & sales automation"
    ]
@@ -1059,7 +1069,11 @@ const DATA = {
     "pt": "Trabalhar com IA: prompting e fluxos assistidos.",
     "ro": "Lucru cu AI: prompting și fluxuri asistate.",
     "ru": "Работа с ИИ: промптинг и ИИ-процессы."
-   }
+   },
+   "c": [
+    "Claude Code 101",
+    "https://academy.claude.com/verify/e84d9c1a3eb6158b6c3ade5a542ad427"
+   ]
   },
   {
    "s": "next",
@@ -1228,6 +1242,12 @@ const DATA = {
     "ru": "ИИ и безопасность"
    },
    "items": [
+    [
+     "Claude Code 101",
+     "Claude Academy",
+     2026,
+     "https://academy.claude.com/verify/e84d9c1a3eb6158b6c3ade5a542ad427"
+    ],
     [
      "Enterprise Cybersecurity Strategies",
      "Academia Portugal Digital · NAU",
