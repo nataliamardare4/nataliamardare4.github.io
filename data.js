@@ -1070,7 +1070,7 @@ const DATA = {
     "ro": "Lucru cu AI: prompting și fluxuri asistate.",
     "ru": "Работа с ИИ: промптинг и ИИ-процессы."
    },
-   "c": [25, 48]
+   "c": [37, 70]
   },
   {
    "s": "next",
@@ -1239,6 +1239,12 @@ const DATA = {
     "ru": "ИИ и безопасность"
    },
    "items": [
+    [
+     "Introduction to Model Context Protocol",
+     "Claude Academy",
+     2026,
+     "https://academy.claude.com/verify/9ec90ff276db7d19e3859ab9bb6b1e90"
+    ],
     [
      "AI Fluency for builders",
      "Claude Academy",
