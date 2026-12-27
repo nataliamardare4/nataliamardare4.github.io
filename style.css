@@ -30,7 +30,7 @@ select{font:inherit;background:var(--card);color:var(--text);border:1px solid va
 .ring text{font:600 22px 'JetBrains Mono',monospace;text-anchor:middle;fill:var(--text)}
 #legend li{font-size:.9rem}#legend li::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--k);margin-right:.5rem}
 .road span{font:600 .72rem 'JetBrains Mono',monospace;border:1px solid var(--line);border-radius:var(--r);padding:.1rem .5rem;display:inline-block;margin-bottom:.6rem;color:var(--muted)}
-.road.now{border-color:var(--a1)}.road.now span{background:var(--a1);border-color:var(--a1);color:var(--on)}.road .done{margin-top:.6rem;font-weight:600}
+.road.now{border-color:var(--a1)}.road.now span{background:var(--a1);border-color:var(--a1);color:var(--on)}.study{display:grid;grid-template-columns:1fr auto;gap:.5rem .6rem;margin-top:.9rem;font-size:.85rem}.study .dots{grid-column:1/-1;margin:0}.study .dots em{flex:1}
 summary{cursor:pointer}
 .fold>summary{display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap;list-style:none;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:1rem 1.3rem}
 .fold>summary h2{margin:0}

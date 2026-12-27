@@ -52,7 +52,7 @@ function render() {
   $("#lang").value = lang;
   document.querySelectorAll("[data-t]").forEach((e) => (e.textContent = U(e.dataset.t)));
   fill("skills", DATA.skills, (s) => `<article class="skill"><h3>${T(s.t)}</h3><p>${T(s.d)}</p><ul>${s.k.map((k) => `<li>${k}</li>`).join("")}</ul></article>`);
-  fill("road", DATA.road, (r) => `<article class="soft road ${r.s}"><span>${U(r.s)}</span><h3>${T(r.t)}</h3><p>${T(r.d)}</p>${r.c ? `<p class="done">✓ ${U("done")}: ${out(r.c[1], r.c[0])}</p>` : ""}</article>`);
+  fill("road", DATA.road, (r) => `<article class="soft road ${r.s}"><span>${U(r.s)}</span><h3>${T(r.t)}</h3><p>${T(r.d)}</p>${r.c ? `<div class="study"><b>${U("done")}</b><b>${r.c[0]}/${r.c[1]}</b><i class="dots" aria-hidden="true">${[...Array(10).keys()].map((k) => `<em class="${k < Math.round((10 * r.c[0]) / r.c[1]) ? "on" : ""}"></em>`).join("")}</i></div>` : ""}</article>`);
   fill("soft", DATA.soft, (s) => `<article class="soft"><h3>${T(s.t)}</h3><p>${T(s.d)}</p></article>`);
   fill("langs", DATA.langs, (l) => `<li><b>${T(l.n)}</b><span>${T(l.l)}</span><i class="dots" aria-hidden="true">${[1, 2, 3, 4, 5].map((n) => `<em class="${n <= l.v ? "on" : ""}"></em>`).join("")}</i></li>`);
   fill("exp", DATA.exp, (x) => `<li><time>${x.y}</time><div><b>${T(x.t)}</b><span>${x.o}</span></div></li>`);

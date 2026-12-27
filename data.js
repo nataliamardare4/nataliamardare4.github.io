@@ -244,13 +244,13 @@ const DATA = {
    "ru": "Цель"
   },
   "done": {
-   "en": "Completed",
-   "it": "Completato",
-   "fr": "Terminé",
-   "de": "Abgeschlossen",
-   "pt": "Concluído",
-   "ro": "Finalizat",
-   "ru": "Завершено"
+   "en": "Lessons completed",
+   "it": "Lezioni completate",
+   "fr": "Leçons terminées",
+   "de": "Abgeschlossene Lektionen",
+   "pt": "Aulas concluídas",
+   "ro": "Lecții finalizate",
+   "ru": "Пройденные уроки"
   },
   "cert_h": {
    "en": "Certificates",
@@ -1070,10 +1070,7 @@ const DATA = {
     "ro": "Lucru cu AI: prompting și fluxuri asistate.",
     "ru": "Работа с ИИ: промптинг и ИИ-процессы."
    },
-   "c": [
-    "Claude Code 101",
-    "https://academy.claude.com/verify/e84d9c1a3eb6158b6c3ade5a542ad427"
-   ]
+   "c": [25, 48]
   },
   {
    "s": "next",
@@ -1242,6 +1239,12 @@ const DATA = {
     "ru": "ИИ и безопасность"
    },
    "items": [
+    [
+     "AI Fluency for builders",
+     "Claude Academy",
+     2026,
+     "https://academy.claude.com/verify/65e35136a6c90f29f7fe51938b55675d"
+    ],
     [
      "Claude Code 101",
      "Claude Academy",
